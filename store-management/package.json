@@ -1,0 +1,11 @@
+{
+  "name": "barakat-store-management",
+  "version": "1.0.0",
+  "description": "نظام إدارة المستودع - Barakat Store Management System",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.0.0"
+  }
+}
